@@ -56,6 +56,12 @@ public sealed record SaveFixture(
             new SaveStatistics(124066, 15048, 6, 13, 24, 5201, 450, 4361, 0, 2, 1));
 
         yield return new SaveFixture(
+            "Save_1.2.sav",
+            60,
+            "Sector 39 Extraction",
+            new SaveStatistics(28832, 2320, 11, 0, 4, 819, 127, 936, 0, 7, 1));
+
+        yield return new SaveFixture(
             "KoenDenn_autosave_1.sav",
             52,
             "KoenDenn",

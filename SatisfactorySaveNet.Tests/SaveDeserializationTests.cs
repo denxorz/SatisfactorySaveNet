@@ -37,4 +37,5 @@ public sealed class SaveDeserializationTests
         save.Body.Should().NotBeNull();
         save.Body!.BodyType.Should().Be(BodyConstraint.V8);
     }
+
 }
